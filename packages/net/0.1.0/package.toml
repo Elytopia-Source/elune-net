@@ -1,0 +1,5 @@
+name = "net"
+version = "0.1.0"
+author = "Elytopia"
+license = "MIT"
+description = "Network API surface for Elytopia Lua packages. Version 0.1.0 is unapproved: every network call fails until the package is approved and given hosts."

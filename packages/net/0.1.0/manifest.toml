@@ -1,0 +1,2 @@
+# Hosts this package may contact. Empty: unapproved, no network access.
+hosts = []
